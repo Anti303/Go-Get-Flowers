@@ -45,9 +45,11 @@ int quickLinked::pop()
         return 0;
     }
     if(head->next == nullptr) {
+        int deletedNum = head->data;
         delete head;
         head = nullptr;
         tail = nullptr;
+        return deletedNum;
     } else {
         Node* smallestNode = head;
 
