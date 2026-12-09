@@ -40,8 +40,10 @@ int main() {
   tutorial();
 
   binaryAdventure Go_Get_Flowers;
-  cout << "Max Points: " << Go_Get_Flowers.maxPoints() << "\n\n";
   Go_Get_Flowers.game();
+  cout << "\n\nWhatever your answer, thank you for playing our game!\n";
+  cout << "Your Points: " << Go_Get_Flowers.pointTotal << endl;
+  cout << "Max Points: " << Go_Get_Flowers.maxPoints() << "\n\n";
 }
 
 void tutorial()

@@ -29,12 +29,13 @@ private:
     };
 
     Node* root;
-    int pointTotal = 0;
 
     void gameHelper(Node* p);
     void destruction(Node* p);
     int maxHelper(Node* p);
 public:
+    int pointTotal = 0;
+
     binaryAdventure(); // O(1) or O(n)
     ~binaryAdventure(); // O(n)
     void game(); // O(h)
