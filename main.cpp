@@ -5,6 +5,8 @@
 
 using namespace std;
 
+void tutorial();
+
 int main() {
   // Unsorted Linked List Test
   quickLinked first;
@@ -35,19 +37,25 @@ int main() {
   cout << endl;
 
   // Adventure Game Test
-  binaryAdventure babyGame; // We should rename this
-  cout << "Max Points: " << babyGame.maxPoints() << "\n\n";
-  babyGame.game();
-  
+  tutorial();
 
+  binaryAdventure Go_Get_Flowers;
+  cout << "Max Points: " << Go_Get_Flowers.maxPoints() << "\n\n";
+  Go_Get_Flowers.game();
+}
 
-
-
-
-  /*
-    Game Story:
-      Byte, the Adventurer
-      Genre: Adventure, Visual Novel
-      Go pick flowers -> fighting god
-  */
+void tutorial()
+{
+  bool gameloop = true;
+  while(gameloop) {
+    int tuto;
+    cout << "\t\t\t\t    You're a little adventurer named Byte\n";
+    cout << "\t\t Might be a little clumsy at times but he always tries to do the right thing\n";
+    cout << "\t\tAre you ready to experience his adventure? (Tutorial: Type 1 or 2 to continue)\n";
+    cout << "> ";
+    cin >> tuto;
+    if(tuto == 1 || tuto == 2) {
+      gameloop = false;
+    }
+  }
 }
